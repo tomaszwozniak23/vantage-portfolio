@@ -1,0 +1,133 @@
+{
+  "currency": "PLN",
+  "lastSyncedAt": "2026-12-23T00:19:54Z",
+  "positions": [
+    {
+      "id": "pos-1",
+      "ticker": "XTB.WA",
+      "name": "XTB S.A.",
+      "category": "GPW",
+      "currency": "PLN",
+      "quantity": 45,
+      "avgPrice": 64.2,
+      "currentPrice": 115.36
+    },
+    {
+      "id": "pos-2",
+      "ticker": "KGH.WA",
+      "name": "KGHM Polska Miedź",
+      "category": "GPW",
+      "currency": "PLN",
+      "quantity": 20,
+      "avgPrice": 146.5,
+      "currentPrice": 240.0
+    },
+    {
+      "id": "pos-3",
+      "ticker": "PKO.WA",
+      "name": "PKO Bank Polski",
+      "category": "GPW",
+      "currency": "PLN",
+      "quantity": 60,
+      "avgPrice": 58.4,
+      "currentPrice": 103.74
+    },
+    {
+      "id": "pos-4",
+      "ticker": "VWCE.DE",
+      "name": "Vanguard FTSE All-World UCITS ETF",
+      "category": "ETF",
+      "currency": "EUR",
+      "quantity": 18,
+      "avgPrice": 124.8,
+      "currentPrice": 166.46
+    },
+    {
+      "id": "pos-5",
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "category": "US Equity",
+      "currency": "USD",
+      "quantity": 6,
+      "avgPrice": 418.0,
+      "currentPrice": 458.91
+    },
+    {
+      "id": "pos-6",
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "category": "US Equity",
+      "currency": "USD",
+      "quantity": 15,
+      "avgPrice": 122.4,
+      "currentPrice": 134.93
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep-1",
+      "date": "2026-09-05",
+      "amount": 10000,
+      "note": "Startowy kapitał portfela"
+    },
+    {
+      "id": "dep-2",
+      "date": "2026-10-03",
+      "amount": 3500,
+      "note": "Regularna dopłata miesięczna"
+    },
+    {
+      "id": "dep-3",
+      "date": "2026-11-04",
+      "amount": 4000,
+      "note": "Dopłata + nadwyżka gotówki"
+    },
+    {
+      "id": "dep-4",
+      "date": "2026-12-02",
+      "amount": 3500,
+      "note": "Dopłata grudniowa pod rebalance"
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-1",
+      "date": "2026-12-18",
+      "ticker": "KGH.WA",
+      "title": "Korekta na miedzi — trzymam bez paniki",
+      "emotion": "Calm",
+      "tags": [
+        "commodities",
+        "patience",
+        "drawdown"
+      ],
+      "content": "Spadek poniżej średniej ceny zakupu przy słabszym sentymencie na surowcach. Teza fundamentalna bez zmian, nie dokładam jeszcze transzy — czekam na reakcję na wsparciu."
+    },
+    {
+      "id": "jrn-2",
+      "date": "2026-12-04",
+      "ticker": "VWCE.DE",
+      "title": "Automatyczna dokupka rdzenia portfela",
+      "emotion": "Disciplined",
+      "tags": [
+        "etf",
+        "dca",
+        "core"
+      ],
+      "content": "Standardowe DCA po wpływie gotówki. Zero kombinowania z timingiem rynku, ETF ma robić spokojną bazę pod resztę pozycji."
+    },
+    {
+      "id": "jrn-3",
+      "date": "2026-11-19",
+      "ticker": "XTB.WA",
+      "title": "Przegląd po wynikach kwartalnych",
+      "emotion": "Confident",
+      "tags": [
+        "earnings",
+        "gpw",
+        "growth"
+      ],
+      "content": "Mocny przyrost bazy klientów i sensowna rentowność mimo wyższych kosztów marketingu. Zostawiam pełną pozycję i podnoszę mentalny alarm dopiero przy załamaniu dynamiki nowych kont."
+    }
+  ]
+}

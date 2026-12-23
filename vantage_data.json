@@ -1,0 +1,39 @@
+{
+  "currency": "USD",
+  "positions": [
+    {
+      "id": "pos_1",
+      "ticker": "SPY",
+      "category": "ETF",
+      "openDate": "2026-11-04",
+      "entryAmount": 20000,
+      "currentValue": 21180,
+      "deductCash": true,
+      "thesis": "Core index exposure."
+    }
+  ],
+  "trades": [
+    {
+      "id": "tr_1",
+      "ticker": "NVDA",
+      "side": "LONG",
+      "category": "Equities",
+      "openDate": "2026-11-05",
+      "closeDate": "2026-11-08",
+      "entryAmount": 8000,
+      "exitAmount": 8920,
+      "tag": "Target Hit",
+      "thesis": "Breakout from 3-week tight consolidation.",
+      "review": "Scaled out into resistance as planned."
+    }
+  ],
+  "deposits": [
+    {
+      "id": "dep_1",
+      "type": "deposit",
+      "date": "2026-11-02",
+      "amount": 50000,
+      "note": "Initial funding"
+    }
+  ]
+}
